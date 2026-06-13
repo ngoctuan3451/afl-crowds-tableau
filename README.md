@@ -18,11 +18,11 @@ How have AFL crowds changed over time, and what explains the differences between
 
 | Source | What it provides |
 |---|---|
-| `afl_crowd.xlsx` | AFL crowd / attendance figures |
-| `attendances_by_venue_since_1997_excl_20_21.csv` | Attendance by venue, 1997 onward (COVID years 2020–21 excluded) |
-| `afl_group_2013_2022.xlsx` | AFL grouping data, 2013–2022 |
-| `Australian Population.xlsx` | Population, for per-capita / context comparison |
-| `archive/` (`games.csv`, `players.csv`, `stats.csv`) | Supporting match, player, and stats data |
+| `data/afl_crowd.xlsx` | AFL crowd / attendance figures |
+| `data/attendances_by_venue_since_1997_excl_20_21.csv` | Attendance by venue, 1997 onward (COVID years 2020–21 excluded) |
+| `data/afl_group_2013_2022.xlsx` | AFL grouping data, 2013–2022 |
+| `data/Australian Population.xlsx` | Population, for per-capita / context comparison |
+| `data/archive/` (`games.csv`, `players.csv`, `stats.csv`) | Supporting match, player, and stats data |
 
 ## What I did
 
@@ -49,13 +49,17 @@ Or just view it on [Tableau Public](https://public.tableau.com/app/profile/tuan.
 
 ```
 .
-├── Assignement 1.twbx      # packaged Tableau workbook (data bundled in)
-├── afl_crowd.xlsx
-├── afl_group_2013_2022.xlsx
-├── attendances_by_venue_since_1997_excl_20_21.csv
-├── Australian Population.xlsx
-├── archive/                # games.csv, players.csv, stats.csv
-└── docs/preview.png        # README thumbnail (add your screenshot)
+├── Assignement 1.twbx          # packaged Tableau workbook (data bundled in)
+├── data/                       # raw source data
+│   ├── afl_crowd.xlsx
+│   ├── afl_group_2013_2022.xlsx
+│   ├── attendances_by_venue_since_1997_excl_20_21.csv
+│   ├── Australian Population.xlsx
+│   └── archive/                # games.csv, players.csv, stats.csv
+├── docs/
+│   └── preview.png             # README thumbnail (add your screenshot)
+├── README.md
+└── .gitignore
 ```
 
 ## Built with
