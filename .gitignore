@@ -1,0 +1,12 @@
+# Assignment spec (Monash copyright — keep private)
+FIT2179 Data Visualisation 1 (1).pdf
+
+# Tableau temp / lock / backup files
+*.twbr
+~*.twb*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
